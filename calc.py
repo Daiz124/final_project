@@ -8,8 +8,6 @@ def calculator():
             print(f"Результат: {a} + {b} = {a + b}")
         elif op == "-":
             print(f"Результат: {a} - {b} = {a - b}")
-        elif op == "*":
-            print(f"Результат: {a} * {b} = {a * b}")
         elif op == "/":
             if b == 0:
                 print("Ошибка: деление на ноль невозможно")
